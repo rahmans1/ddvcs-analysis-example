@@ -1,0 +1,32 @@
+{
+ "base": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/ddvcs-ee-bh-1M",
+ "sample": "ab_9x275_ddvcs_ee_bhonly_hplus_hiacc",
+ "words": [
+  "ab_9x275_ddvcs_ee_bhonly_hplus_hiacc"
+ ],
+ "source": "list ../lists/ddvcs-ee-bh-1M.files.txt.gz, made 2026-12-11T12:18:56+00:00",
+ "made": "2026-12-11T12:18:56+00:00",
+ "files_in_sample": 1000,
+ "files": [
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/ddvcs-ee-bh-1M/FILE/ab_9x275_ddvcs_ee_bhonly_hplus_hiacc/plain/RECO_RNTUPLE/ab_9x275_ddvcs_ee_bhonly_hplus_hiacc.0000.eicrecon.edm4eic.root",
+   "size": 262130020,
+   "run": "ab_9x275_ddvcs_ee_bhonly_hplus_hiacc"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/ddvcs-ee-bh-1M/FILE/ab_9x275_ddvcs_ee_bhonly_hplus_hiacc/plain/RECO_RNTUPLE/ab_9x275_ddvcs_ee_bhonly_hplus_hiacc.0001.eicrecon.edm4eic.root",
+   "size": 242572099,
+   "run": "ab_9x275_ddvcs_ee_bhonly_hplus_hiacc"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/ddvcs-ee-bh-1M/FILE/ab_9x275_ddvcs_ee_bhonly_hplus_hiacc/plain/RECO_RNTUPLE/ab_9x275_ddvcs_ee_bhonly_hplus_hiacc.0002.eicrecon.edm4eic.root",
+   "size": 252678723,
+   "run": "ab_9x275_ddvcs_ee_bhonly_hplus_hiacc"
+  },
+  {
+   "url": "root://dtn2304.jlab.org:8443//jlab-osdf-ro/eic/EPIC/work/USER_TEST/ddvcs-ee-bh-1M/FILE/ab_9x275_ddvcs_ee_bhonly_hplus_hiacc/plain/RECO_RNTUPLE/ab_9x275_ddvcs_ee_bhonly_hplus_hiacc.0003.eicrecon.edm4eic.root",
+   "size": 257114163,
+   "run": "ab_9x275_ddvcs_ee_bhonly_hplus_hiacc"
+  }
+ ]
+}

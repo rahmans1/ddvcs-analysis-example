@@ -1,0 +1,46 @@
+{
+ "reader": "uproot",
+ "sample": "ab_9x275_ddvcs_ee_bhonly_hplus_hiacc",
+ "files": 4,
+ "events": 4000,
+ "reco_pairs": 2460,
+ "phases": [
+  {
+   "phase": "start-up: imports",
+   "wall": 3.57,
+   "cpu": 3.05,
+   "MB": 21.5
+  },
+  {
+   "phase": "file 1",
+   "wall": 3.74,
+   "cpu": 2.14,
+   "MB": 35.0
+  },
+  {
+   "phase": "file 2",
+   "wall": 3.41,
+   "cpu": 2.06,
+   "MB": 28.7
+  },
+  {
+   "phase": "file 3",
+   "wall": 3.5,
+   "cpu": 2.13,
+   "MB": 30.9
+  },
+  {
+   "phase": "file 4",
+   "wall": 3.75,
+   "cpu": 2.16,
+   "MB": 32.0
+  }
+ ],
+ "start_s": 3.6,
+ "per_file_s": 3.6,
+ "per_file_cpu_s": 2.1,
+ "start_MB": 21.5,
+ "per_file_MB": 31.6,
+ "total_s": 18.0,
+ "made": "2026-12-11T12:28:35+00:00"
+}

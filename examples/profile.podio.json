@@ -1,0 +1,46 @@
+{
+ "reader": "podio",
+ "sample": "ab_9x275_ddvcs_ee_bhonly_hplus_hiacc",
+ "files": 4,
+ "events": 4000,
+ "reco_pairs": 2460,
+ "phases": [
+  {
+   "phase": "start-up: imports",
+   "wall": 4.01,
+   "cpu": 3.77,
+   "MB": 9.0
+  },
+  {
+   "phase": "file 1",
+   "wall": 27.17,
+   "cpu": 26.47,
+   "MB": 265.8
+  },
+  {
+   "phase": "file 2",
+   "wall": 13.44,
+   "cpu": 12.86,
+   "MB": 244.5
+  },
+  {
+   "phase": "file 3",
+   "wall": 13.84,
+   "cpu": 13.29,
+   "MB": 254.6
+  },
+  {
+   "phase": "file 4",
+   "wall": 14.0,
+   "cpu": 13.5,
+   "MB": 259.1
+  }
+ ],
+ "start_s": 4.0,
+ "per_file_s": 17.1,
+ "per_file_cpu_s": 16.5,
+ "start_MB": 9.0,
+ "per_file_MB": 256.0,
+ "total_s": 72.5,
+ "made": "2026-12-11T12:29:48+00:00"
+}
